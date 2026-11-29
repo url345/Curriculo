@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kit Currículo Certo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#14202b;--mute:#5a6876;--acc:#1f4fff;--acc-ink:#fff;--mark:#ffd84d;--line:#d9e0e7;--bad:#c0392b;--ok:#13804b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161d;--card:#18222c;--ink:#eef2f6;--mute:#9aa8b6;--acc:#6b8bff;--acc-ink:#0b1220;--line:#2b3947;--bad:#ff7b6b;--ok:#4cd08a}}
+:root[data-theme="dark"]{--bg:#0f161d;--card:#18222c;--ink:#eef2f6;--mute:#9aa8b6;--acc:#6b8bff;--acc-ink:#0b1220;--line:#2b3947;--bad:#ff7b6b;--ok:#4cd08a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:800}h2{font-size:clamp(1.55rem,5vw,2.2rem);font-weight:700}h3{font-size:1.15rem;font-weight:700}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}section{padding:44px 0}
+p{margin:0 0 1em}.mute{color:var(--mute)}
+.btn{display:block;width:100%;text-align:center;background:var(--acc);color:var(--acc-ink);font:700 1.1rem "Bricolage Grotesque",sans-serif;padding:17px 20px;border:0;border-radius:10px;cursor:pointer;text-decoration:none}
+.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.hero{padding-top:36px}.price s{color:var(--mute)}.price b{background:var(--mark);color:#14202b;padding:0 8px;border-radius:4px;font-size:1.5em}
+.cv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.cv div{background:var(--card);border:2px solid var(--line);border-radius:6px;padding:14px;font-size:.8rem;line-height:1.4}
+.cv .bad{border-color:var(--bad)}.cv .good{border-color:var(--ok)}
+.cv strong{display:block;margin-bottom:6px}.bad strong{color:var(--bad)}.good strong{color:var(--ok)}
+.cv .bad p{text-decoration:line-through;text-decoration-color:var(--bad)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:14px}
+.list{list-style:none;padding:0;margin:0}.list li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+.list li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.list.x li:before{content:"✕";color:var(--bad)}
+.bonus{display:flex;justify-content:space-between;gap:12px}.bonus s{color:var(--mute);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}summary{font-weight:600;cursor:pointer}
+.quote{border-left:4px solid var(--acc);padding-left:14px;margin:0 0 16px}
+#checkout{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+label.f{display:block;font-weight:600;margin-bottom:14px}
+input[type=text],input[type=email],input[type=tel]{width:100%;margin-top:6px;padding:14px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.bump{border:2px dashed var(--acc);border-radius:10px;padding:16px;background:var(--bg);margin:20px 0}
+.bump .top{background:var(--mark);color:#14202b;font-weight:700;padding:6px 12px;border-radius:6px;display:inline-block;margin-bottom:10px;font-size:.9rem}
+.bump label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-weight:600}.bump input{width:22px;height:22px;margin-top:3px;accent-color:var(--acc);flex:none}
+.sum{border-top:1px solid var(--line);margin:18px 0;padding-top:14px}.sum div{display:flex;justify-content:space-between;padding:3px 0}.sum .t{font:800 1.3rem "Bricolage Grotesque",sans-serif}
+.pay{display:flex;gap:10px;margin:14px 0}.pay span{flex:1;border:2px solid var(--acc);border-radius:8px;padding:10px;text-align:center;font-weight:600}
+#msg{margin-top:12px;font-weight:600}.sec{text-align:center;font-size:.85rem;color:var(--mute);margin-top:12px}
+footer{padding:30px 0 90px;font-size:.8rem;color:var(--mute);text-align:center}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);z-index:5}
+@media (min-width:760px){.sticky{display:none}}
+@media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:active{transform:scale(.98)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="hero">
+<p class="mute"><b>Kit Currículo Certo</b> · acesso digital imediato</p>
+<h1>Seu currículo pode estar sendo descartado em segundos. Corrija isso hoje.</h1>
+<p>10 modelos editáveis + guia passo a passo para montar um currículo claro e profissional em cerca de 15 minutos, mesmo sem experiência.</p>
+<div class="cv" aria-label="Exemplo de antes e depois">
+<div class="bad"><strong>Antes</strong><p>Objetivo: conseguir uma oportunidade para crescer.</p><p>Responsável por várias tarefas.</p><p>Fonte diferente em cada linha.</p></div>
+<div class="good"><strong>Depois</strong><p>Atendente com 2 anos de experiência em vendas e fidelização de clientes.</p><p>Atendi em média 60 clientes por dia e organizei o estoque semanal.</p></div>
+</div>
+<p class="price">De <s>R$ 97</s> por apenas <b>R$ 19,90</b></p>
+<a class="btn" href="#checkout">QUERO MEU KIT AGORA</a>
+<p class="sec">Pagamento por PIX ou cartão · garantia de 7 dias</p>
+</section>
+
+<section>
+<h2>Você se identifica?</h2>
+<ul class="list x">
+<li>Envia currículo e quase nunca recebe resposta</li>
+<li>Não sabe o que escrever por não ter experiência</li>
+<li>Perde horas na formatação e o resultado fica estranho</li>
+<li>Tem medo de errar na entrevista</li>
+</ul>
+<p class="mute" style="margin-top:14px">Recrutadores costumam passar poucos segundos em cada currículo. Clareza e organização fazem diferença.</p>
+</section>
+
+<section>
+<h2>O que você recebe</h2>
+<div class="box"><h3>10 modelos de currículo editáveis</h3><p class="mute">Primeiro emprego, atendimento, administrativo, vendas, operacional, estágio e mais. Word e Canva, já formatados.</p></div>
+<div class="box"><h3>Guia “Preencha cada campo”</h3><p class="mute">O que escrever em cada parte, com exemplos de antes e depois.</p></div>
+<div class="box"><h3>+100 frases e verbos prontos</h3><p class="mute">Descreva suas atividades com clareza, sem copiar texto genérico.</p></div>
+<div class="box"><h3>Checklist com 15 erros que levam ao descarte</h3><p class="mute">Revise em 3 minutos antes de enviar.</p></div>
+</section>
+
+<section>
+<h2>4 bônus incluídos</h2>
+<div class="box bonus"><div><h3>Roteiro de Entrevista</h3><p class="mute" style="margin:0">30 perguntas comuns e como responder.</p></div><s>R$ 19</s></div>
+<div class="box bonus"><div><h3>Carta de Apresentação</h3><p class="mute" style="margin:0">Modelos para e-mail e WhatsApp.</p></div><s>R$ 15</s></div>
+<div class="box bonus"><div><h3>Guia rápido de LinkedIn</h3><p class="mute" style="margin:0">Perfil básico em 20 minutos.</p></div><s>R$ 17</s></div>
+<div class="box bonus"><div><h3>Planilha de Candidaturas</h3><p class="mute" style="margin:0">Controle vagas, datas e retornos.</p></div><s>R$ 12</s></div>
+</section>
+
+<section>
+<h2>Como funciona</h2>
+<ol>
+<li>Você paga e recebe o acesso no e-mail na hora.</li>
+<li>Escolhe o modelo que combina com a vaga.</li>
+<li>Preenche com o guia e as frases prontas.</li>
+<li>Baixa em PDF e envia.</li>
+</ol>
+</section>
+
+<section>
+<h2>Dúvidas comuns</h2>
+<details><summary>Não tenho experiência. Serve para mim?</summary><p class="mute">Sim. Há modelos e frases pensados para primeiro emprego, cursos, projetos e trabalhos voluntários.</p></details>
+<details><summary>Preciso saber usar Word ou Canva?</summary><p class="mute">Não. Os modelos já estão formatados e o guia mostra como editar, passo a passo.</p></details>
+<details><summary>Isso garante que vou conseguir emprego?</summary><p class="mute">Não. Nenhum material garante contratação, porque isso depende da vaga e do seu perfil. O kit ajuda você a apresentar o que tem de forma clara e profissional.</p></details>
+<details><summary>Como recebo?</summary><p class="mute">Por e-mail, logo após a confirmação do pagamento. Funciona no celular e no computador.</p></details>
+<details><summary>E se eu não gostar?</summary><p class="mute">Você tem 7 dias para pedir o reembolso integral.</p></details>
+</section>
+</div>
+
+<section id="checkout">
+<div class="wrap">
+<h2>Finalizar compra</h2>
+<p class="mute">Preencha seus dados para receber o acesso.</p>
+<label class="f">Nome completo<input type="text" id="nome" autocomplete="name"></label>
+<label class="f">E-mail (o acesso será enviado aqui)<input type="email" id="email" autocomplete="email" inputmode="email"></label>
+<label class="f">WhatsApp<input type="tel" id="zap" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000"></label>
+
+<div class="bump">
+<span class="top">Oferta única: só nesta página</span>
+<label><input type="checkbox" id="bump"><span>Sim, quero adicionar o <u>Pack Candidatura Rápida</u> por apenas R$ 9,90<br><span class="mute" style="font-weight:400">30 mensagens prontas para recrutadores, 20 respostas para “qual sua pretensão salarial?” e outras perguntas difíceis, e um modelo de follow-up após a entrevista. De R$ 27.</span></span></label>
+</div>
+
+<div class="box"><b>Forma de pagamento</b>
+<div class="pay"><span>PIX</span><span>Cartão</span></div>
+<p class="mute" style="margin:0;font-size:.9rem">PIX: aprovação em segundos, acesso imediato.</p></div>
+
+<div class="sum">
+<div><span>Kit Currículo Certo + 4 bônus</span><span>R$ 19,90</span></div>
+<div id="rowbump" hidden><span>Pack Candidatura Rápida</span><span>R$ 9,90</span></div>
+<div class="t"><span>Total</span><span id="total">R$ 19,90</span></div>
+</div>
+<button class="btn" id="pagar">PAGAR E RECEBER ACESSO</button>
+<p id="msg" role="status"></p>
+<p class="sec">🔒 Ambiente seguro · Garantia de 7 dias · Acesso por e-mail</p>
+</div>
+</section>
+
+<div class="wrap"><footer>Kit Currículo Certo. Produto digital, sem envio físico. Não garantimos contratação ou resultados específicos: eles dependem de cada pessoa e do mercado. Suporte: seu-email@exemplo.com</footer></div>
+<div class="sticky"><a class="btn" href="#checkout">QUERO POR R$ 19,90</a></div>
+
+<script>
+// Cole aqui o link de pagamento do seu gateway (ou a URL da sua função que cria a cobrança).
+var PAY_URL="";
+var $=function(i){return document.getElementById(i)};
+var bump=$("bump");
+bump.addEventListener("change",function(){
+  $("rowbump").hidden=!bump.checked;
+  $("total").textContent=bump.checked?"R$ 29,80":"R$ 19,90";
+});
+$("pagar").addEventListener("click",function(){
+  var m=$("msg");
+  var nome=$("nome").value.trim(),email=$("email").value.trim(),zap=$("zap").value.replace(/\D/g,"");
+  if(nome.length<3){m.textContent="Informe seu nome completo.";return}
+  if(!/^\S+@\S+\.\S+$/.test(email)){m.textContent="Informe um e-mail válido.";return}
+  if(zap.length<10){m.textContent="Informe seu WhatsApp com DDD.";return}
+  if(!PAY_URL){m.textContent="Pagamento ainda não conectado: defina PAY_URL com o link do seu gateway.";return}
+  var q="?nome="+encodeURIComponent(nome)+"&email="+encodeURIComponent(email)+"&whatsapp="+zap+"&bump="+(bump.checked?1:0);
+  location.href=PAY_URL+q;
+});
+</script>
+</body>
+</html>
